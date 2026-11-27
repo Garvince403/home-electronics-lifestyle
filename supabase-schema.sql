@@ -13,11 +13,25 @@ create table if not exists public.guides (
   updated_at timestamptz not null default now()
 );
 
+create table if not exists public.products (
+  id uuid primary key default gen_random_uuid(),
+  slug text not null unique check (slug ~ '^[a-z0-9]+(-[a-z0-9]+)*$'),
+  title text not null check (length(trim(title)) > 0),
+  category text not null check (category in ('electronics', 'kitchen', 'lifestyle')),
+  summary text not null check (length(trim(summary)) > 0),
+  amazon_url text not null check (amazon_url ~ '^https://'),
+  sort_order integer not null default 10 check (sort_order >= 0),
+  is_published boolean not null default true,
+  created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now()
+);
+
 create table if not exists public.site_admins (
   email text primary key check (email = lower(email))
 );
 
 alter table public.guides enable row level security;
+alter table public.products enable row level security;
 alter table public.site_admins enable row level security;
 
 create or replace function public.is_site_admin()
@@ -53,9 +67,16 @@ create trigger set_guides_updated_at
 before update on public.guides
 for each row execute function public.set_guide_updated_at();
 
+drop trigger if exists set_products_updated_at on public.products;
+create trigger set_products_updated_at
+before update on public.products
+for each row execute function public.set_guide_updated_at();
+
 grant usage on schema public to anon, authenticated;
 grant select on public.guides to anon, authenticated;
 grant insert, update, delete on public.guides to authenticated;
+grant select on public.products to anon, authenticated;
+grant insert, update, delete on public.products to authenticated;
 revoke all on public.site_admins from anon, authenticated;
 
 drop policy if exists "Anyone can read published guides" on public.guides;
@@ -80,6 +101,31 @@ with check ((select public.is_site_admin()));
 drop policy if exists "Site admins can delete guides" on public.guides;
 create policy "Site admins can delete guides"
 on public.guides for delete
+to authenticated
+using ((select public.is_site_admin()));
+
+drop policy if exists "Anyone can read published products" on public.products;
+create policy "Anyone can read published products"
+on public.products for select
+to anon, authenticated
+using (is_published or (select public.is_site_admin()));
+
+drop policy if exists "Site admins can insert products" on public.products;
+create policy "Site admins can insert products"
+on public.products for insert
+to authenticated
+with check ((select public.is_site_admin()));
+
+drop policy if exists "Site admins can update products" on public.products;
+create policy "Site admins can update products"
+on public.products for update
+to authenticated
+using ((select public.is_site_admin()))
+with check ((select public.is_site_admin()));
+
+drop policy if exists "Site admins can delete products" on public.products;
+create policy "Site admins can delete products"
+on public.products for delete
 to authenticated
 using ((select public.is_site_admin()));
 

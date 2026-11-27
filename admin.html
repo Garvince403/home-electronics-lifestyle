@@ -100,6 +100,53 @@
         </form>
 
         <div class="guide-admin-list" id="guide-admin-list" aria-live="polite"></div>
+
+        <div class="dashboard-heading product-dashboard-heading">
+          <div>
+            <h2>Top picks</h2>
+            <p>Manually selected products for the homepage; this is not a live Amazon ranking.</p>
+          </div>
+          <button class="button button-dark" id="new-product" type="button">Add a product pick</button>
+        </div>
+
+        <form class="admin-panel guide-form" id="product-form" hidden>
+          <input id="product-id" type="hidden" />
+          <h2 id="product-form-heading">Add a product pick</h2>
+          <label>
+            Product name
+            <input id="product-title" type="text" maxlength="120" required />
+          </label>
+          <label>
+            Category
+            <select id="product-category" required>
+              <option value="electronics">Home electronics</option>
+              <option value="kitchen">Kitchen &amp; appliances</option>
+              <option value="lifestyle">Everyday living</option>
+            </select>
+          </label>
+          <label>
+            Why you picked it
+            <textarea id="product-summary" rows="3" maxlength="300" required></textarea>
+          </label>
+          <label>
+            Amazon affiliate link
+            <input id="product-amazon-url" type="url" placeholder="https://www.amazon.com/..." required />
+          </label>
+          <label>
+            Display order
+            <input id="product-order" type="number" min="0" step="1" value="10" required />
+          </label>
+          <label class="checkbox-label">
+            <input id="product-published" type="checkbox" checked />
+            Publish this product pick
+          </label>
+          <div class="form-actions">
+            <button class="button button-dark" type="submit">Save product pick</button>
+            <button class="button button-secondary" id="cancel-product" type="button">Cancel</button>
+          </div>
+        </form>
+
+        <div class="guide-admin-list" id="product-admin-list" aria-live="polite"></div>
       </section>
     </main>
 
