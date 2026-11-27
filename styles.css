@@ -1079,6 +1079,15 @@ input {
   font-size: 0.72rem;
 }
 
+.content-status {
+  margin: 1rem 0 0;
+  padding: 0.8rem 1rem;
+  border-left: 3px solid var(--orange);
+  background: #f3e8dc;
+  color: #674a3b;
+  font-size: 0.8rem;
+}
+
 .no-results {
   margin: 1.5rem 0;
   color: var(--muted);
@@ -1198,6 +1207,10 @@ input {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
+}
+
+.footer-main > a:last-child {
+  font-weight: 700;
 }
 
 .footer-main {

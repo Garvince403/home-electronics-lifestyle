@@ -2,7 +2,6 @@ const navToggle = document.querySelector('.nav-toggle');
 const siteNav = document.querySelector('.site-nav');
 const searchInput = document.querySelector('#guide-search');
 const filterButtons = document.querySelectorAll('.filter-chip');
-const guideCards = document.querySelectorAll('.guide-card');
 const noResults = document.querySelector('#no-results');
 const year = document.querySelector('#year');
 
@@ -30,6 +29,7 @@ if (navToggle && siteNav) {
 
 function updateGuides() {
   const query = searchInput ? searchInput.value.trim().toLowerCase() : '';
+  const guideCards = document.querySelectorAll('.guide-card[data-category]');
   let visibleCount = 0;
 
   guideCards.forEach((card) => {
@@ -46,6 +46,8 @@ function updateGuides() {
     noResults.hidden = visibleCount > 0;
   }
 }
+
+document.addEventListener('guides:updated', updateGuides);
 
 filterButtons.forEach((button) => {
   button.addEventListener('click', () => {
