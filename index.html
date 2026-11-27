@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Practical guides to home electronics, kitchen appliances, and everyday living."
+    />
+    <meta name="theme-color" content="#f6f5f0" />
+    <title>Nest &amp; Current — Thoughtful picks for home and everyday life</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="disclosure-bar">
+      <p>As an Amazon Associate I earn from qualifying purchases.</p>
+    </div>
+
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#home" aria-label="Nest and Current home">
+          <span class="brand-mark" aria-hidden="true">n.</span>
+          <span>Nest <span class="brand-amp">&amp;</span> Current</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="#guides">Explore guides</a>
+          <a href="#editorial">Our approach</a>
+          <a class="nav-cta" href="#guides">Find your next upgrade <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="container hero-layout">
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span> A thoughtful home starts here</p>
+            <h1>Good choices.<br /><em>Better everyday.</em></h1>
+            <p class="hero-intro">
+              Clear, practical guides to the appliances, technology, and little home upgrades
+              that make daily life work better.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-dark" href="#guides">Browse the guides <span aria-hidden="true">↓</span></a>
+              <a class="quiet-link" href="#editorial">How we choose <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="hero-proof">
+              <span class="proof-icon" aria-hidden="true">✳</span>
+              <span>Useful advice, without the overwhelm.</span>
+            </div>
+          </div>
+
+          <div class="hero-art" aria-label="Illustration of a thoughtfully arranged home">
+            <div class="art-sun"></div>
+            <div class="art-label">THE EVERYDAY EDIT <span>01 — 04</span></div>
+            <div class="art-window"><span></span><span></span><span></span><span></span></div>
+            <div class="art-shelf"></div>
+            <div class="art-plant"><i></i><i></i><i></i><b></b></div>
+            <div class="art-lamp"><i></i><b></b><span></span></div>
+            <div class="art-console"><span></span><i></i><i></i><b></b></div>
+            <div class="art-book art-book-one"></div>
+            <div class="art-book art-book-two"></div>
+            <div class="art-caption">Make room for what makes life easier.</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="category-band" aria-label="Topics covered">
+        <div class="container category-band-inner">
+          <span>Thoughtful picks for</span>
+          <a href="#guides" data-category-link="electronics">Home electronics</a>
+          <span class="category-dot" aria-hidden="true"></span>
+          <a href="#guides" data-category-link="kitchen">Kitchen &amp; appliances</a>
+          <span class="category-dot" aria-hidden="true"></span>
+          <a href="#guides" data-category-link="lifestyle">Everyday living</a>
+        </div>
+      </section>
+
+      <section class="guides-section section-pad" id="guides">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">The useful shortlist</p>
+              <h2>Start with what matters <em>to you.</em></h2>
+            </div>
+            <p class="section-intro">
+              Explore practical buying guides by room, routine, or the problem you want to solve.
+            </p>
+          </div>
+
+          <div class="guide-tools">
+            <div class="filter-list" role="group" aria-label="Filter guides by topic">
+              <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">Everything</button>
+              <button class="filter-chip" type="button" data-filter="electronics" aria-pressed="false">Electronics</button>
+              <button class="filter-chip" type="button" data-filter="kitchen" aria-pressed="false">Kitchen</button>
+              <button class="filter-chip" type="button" data-filter="lifestyle" aria-pressed="false">Lifestyle</button>
+            </div>
+            <label class="search-box">
+              <span class="visually-hidden">Search guides</span>
+              <span class="search-icon" aria-hidden="true">⌕</span>
+              <input id="guide-search" type="search" placeholder="Search guides" autocomplete="off" />
+              <kbd>/</kbd>
+            </label>
+          </div>
+
+          <div class="guide-grid" id="guide-grid">
+            <article class="guide-card guide-card-featured" data-category="kitchen" data-search="air fryer kitchen cooking weeknight counter space">
+              <div class="card-visual visual-kitchen">
+                <span class="card-kicker">IN THE KITCHEN <span>01</span></span>
+                <div class="airfryer-art"><i></i><b></b><span></span></div>
+                <span class="visual-caption">LESS FUSS, MORE FLAVOR</span>
+              </div>
+              <div class="card-copy">
+                <p class="card-meta">Kitchen &amp; appliances</p>
+                <h3>Choosing an air fryer for your everyday cooking</h3>
+                <p>Compare the details that shape day-to-day use, from capacity and counter space to cleanup.</p>
+                <a class="card-link amazon-link" data-query="air fryer" href="https://www.amazon.com/s?k=air+fryer&tag=YOUR_ASSOCIATE_TAG" target="_blank" rel="sponsored nofollow noopener noreferrer">
+                  Browse air fryers on Amazon <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="guide-card" data-category="electronics" data-search="smart plugs home electronics energy routines">
+              <div class="card-visual visual-tech">
+                <span class="card-kicker">A LITTLE SMARTER <span>02</span></span>
+                <div class="plug-art"><span></span><i></i><i></i><b></b></div>
+                <span class="visual-caption">SMALL TECH, USEFUL ROUTINES</span>
+              </div>
+              <div class="card-copy">
+                <p class="card-meta">Home electronics</p>
+                <h3>What to know before buying a smart plug</h3>
+                <p>Check compatibility, connection type, and the features you will actually use.</p>
+                <a class="card-link amazon-link" data-query="smart plugs" href="https://www.amazon.com/s?k=smart+plugs&tag=YOUR_ASSOCIATE_TAG" target="_blank" rel="sponsored nofollow noopener noreferrer">
+                  Browse smart plugs on Amazon <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="guide-card" data-category="lifestyle" data-search="robot vacuum cleaning lifestyle floors pets routine">
+              <div class="card-visual visual-clean">
+                <span class="card-kicker">MAKE SPACE FOR LIVING <span>03</span></span>
+                <div class="vacuum-art"><i></i><b></b><span></span></div>
+                <span class="visual-caption">A ROUTINE THAT RUNS ITSELF</span>
+              </div>
+              <div class="card-copy">
+                <p class="card-meta">Everyday living</p>
+                <h3>Is a robot vacuum right for your home?</h3>
+                <p>Think through floor types, thresholds, upkeep, and the layout of your space.</p>
+                <a class="card-link amazon-link" data-query="robot vacuum" href="https://www.amazon.com/s?k=robot+vacuum&tag=YOUR_ASSOCIATE_TAG" target="_blank" rel="sponsored nofollow noopener noreferrer">
+                  Browse robot vacuums on Amazon <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="guide-card" data-category="kitchen" data-search="coffee maker kitchen appliances coffee morning routine">
+              <div class="card-visual visual-coffee">
+                <span class="card-kicker">A SLOWER MORNING <span>04</span></span>
+                <div class="coffee-art"><i></i><b></b><span></span></div>
+                <span class="visual-caption">YOUR CUP, YOUR WAY</span>
+              </div>
+              <div class="card-copy">
+                <p class="card-meta">Kitchen &amp; appliances</p>
+                <h3>Finding a coffee maker that fits your routine</h3>
+                <p>From a quick single cup to a shared pot, start with how you like to make coffee.</p>
+                <a class="card-link amazon-link" data-query="coffee maker" href="https://www.amazon.com/s?k=coffee+maker&tag=YOUR_ASSOCIATE_TAG" target="_blank" rel="sponsored nofollow noopener noreferrer">
+                  Browse coffee makers on Amazon <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="guide-card" data-category="electronics" data-search="air purifier electronics bedroom room size filters">
+              <div class="card-visual visual-air">
+                <span class="card-kicker">BREATHE A LITTLE EASIER <span>05</span></span>
+                <div class="purifier-art"><i></i><i></i><b></b><span></span></div>
+                <span class="visual-caption">A BETTER FIT FOR YOUR ROOM</span>
+              </div>
+              <div class="card-copy">
+                <p class="card-meta">Home electronics</p>
+                <h3>Air purifier basics: size, filters, and upkeep</h3>
+                <p>Understand room coverage and ongoing filter costs before narrowing down your options.</p>
+                <a class="card-link amazon-link" data-query="air purifier" href="https://www.amazon.com/s?k=air+purifier&tag=YOUR_ASSOCIATE_TAG" target="_blank" rel="sponsored nofollow noopener noreferrer">
+                  Browse air purifiers on Amazon <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="guide-card" data-category="lifestyle" data-search="lighting smart bulbs home lifestyle bedroom living room">
+              <div class="card-visual visual-light">
+                <span class="card-kicker">SET THE RIGHT MOOD <span>06</span></span>
+                <div class="bulb-art"><i></i><b></b><span></span></div>
+                <span class="visual-caption">LIGHT THAT WORKS WITH YOU</span>
+              </div>
+              <div class="card-copy">
+                <p class="card-meta">Everyday living</p>
+                <h3>Smart lighting: a simple place to start</h3>
+                <p>Learn the difference between smart bulbs and switches, and what your setup needs.</p>
+                <a class="card-link amazon-link" data-query="smart light bulbs" href="https://www.amazon.com/s?k=smart+light+bulbs&tag=YOUR_ASSOCIATE_TAG" target="_blank" rel="sponsored nofollow noopener noreferrer">
+                  Browse smart bulbs on Amazon <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+          </div>
+          <p class="no-results" id="no-results" hidden>No guides match that search yet. Try another word or topic.</p>
+          <p class="guide-note">
+            These are starting points, not hands-on product reviews. We do not claim to have tested these items.
+            Check current product details and compatibility before you buy.
+          </p>
+        </div>
+      </section>
+
+      <section class="editorial-section section-pad" id="editorial">
+        <div class="container editorial-layout">
+          <div class="editorial-heading">
+            <p class="eyebrow">A note on recommendations</p>
+            <h2>Helpful first.<br /><em>Always.</em></h2>
+          </div>
+          <div class="editorial-copy">
+            <p class="editorial-lead">
+              Buying something for your home should feel considered, not complicated.
+            </p>
+            <p>
+              Our guides are designed to help you work out what to look for before you shop.
+              We focus on practical questions, explain common features in plain language, and
+              encourage you to check that a product fits your needs.
+            </p>
+            <div class="principles">
+              <div><span>01</span><p><strong>Clarity over hype</strong><br />Straightforward explanations and useful trade-offs.</p></div>
+              <div><span>02</span><p><strong>Your home is unique</strong><br />Fit, routine, and compatibility matter.</p></div>
+              <div><span>03</span><p><strong>Honest disclosure</strong><br />Some links may earn us a commission.</p></div>
+            </div>
+            <p class="affiliate-note">
+              As an Amazon Associate I earn from qualifying purchases. If you buy through links on this site,
+              we may earn a commission at no extra cost to you.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing-section">
+        <div class="container closing-inner">
+          <div>
+            <p class="eyebrow">Your home, your way</p>
+            <h2>Make your next choice a little easier.</h2>
+          </div>
+          <a class="button button-light" href="#guides">Explore the guides <span aria-hidden="true">↑</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">n.</span><span>Nest <span class="brand-amp">&amp;</span> Current</span></a>
+        <p>Thoughtful picks for home and everyday life.</p>
+        <a href="#editorial">Affiliate disclosure</a>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span id="year"></span> Nest &amp; Current</span>
+        <span>Independent guides. Your call, always.</span>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
